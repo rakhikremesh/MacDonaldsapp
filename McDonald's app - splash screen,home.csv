@@ -1,0 +1,51 @@
+McDonald's Application,,,,,,
+Version No :14.1.0,,,,Verified By : Rugma Raghav,,
+Tested By : Rakhi K Remesh,,,,Date :23/08/2025,,
+Environment Details :Android,,,,"Module Name : Splash screen,Home ",,
+SPLASH SCREEN,,,,,,
+TESTID,TEST DESCRIPTION,TEST PROCEDURE,TEST DATA,EXPECTED RESULT,ACTUAL RESULT,STATUS
+MD_SS_01,Check the time limit of the splash screen,1. Open McDonald's application,N/A,The splash screen should have a time limit,Splash screen have time limit,Pass
+MD_SS_02,Check the logo is visible for the user,1. Open McDonald's application,N/A,The logo should be clear ,Logo is clear,Pass
+MD_SS_03,Check whether the logo is static,1. Open McDonald's application,N/A,The logo should be static,Logo is static,Pass
+MD_SS_04,Check the position and size of the logo,1. Open McDonald's application,N/A,The logo should be in center of the screen and in proper size,Logo in center and in  proper sze,Pass
+MD_SS_05,Check the colour combination,1. Open McDonald's application,N/A,The colour combination should be impressive to the user,Logo has impressive colour combination,Pass
+MD_SS_06,Check whether there is not anything other than the logo,1. Open McDonald's application,N/A,There is no other content should display with the logo,No other content displayed with logo,Pass
+MD_SS_07,Check whether the application goes to the home page after the splash screen,1. Open McDonald's application,N/A,After the splash screen it will redirect to the home page,Home page opened after splash screen,Pass
+MD_SS_08,Check whether the splash screen size changes according to different phone screen,1. Open McDonald's application,N/A,The splash screen should not change according to different phone screen size,Splash screen size not changed according to different phone size,Pass
+HOME PAGE,,,,,,
+MD_HP_01,Verify that splash screen redirects to home page,"1. Open McDonald's application
+",N/A,Should redirect to home page,Redirected to home page,Pass
+MD_HP_02,Verify the home page loads without errors,"1. Open McDonald's application
+",N/A,Should load without errors,Redirected without errors,Pass
+MD_HP_03,Verify the application logo displayed correctly,"1. Open McDonald's application
+",N/A,Logo Should displayed correctly,Logo displayed,Pass
+MD_HP_04,Verify tapping on the logo redirects to the homepage from any section,"1. Open McDonald's application
+2.Click on the logo",N/A,Tapping logo should redirects to homepage from any section,Logo tapping redirects to homepage from any section,Pass
+MD_HP_05,Verify the layout is aligned properly across different screen size,"1. Open McDonald's application
+",N/A,Layout aligned properly for different screen size,Layout aligned properly ,Pass
+MD_HP_06,"Verify font styles,sizes and colours are consistent with the design","1. Open McDonald's application
+",N/A,"Font styles,sizes and colours should consistent with design","Font styles,sizes and colours are consistent with design",Pass
+MD_HP_07,"Verify all images,banners and icons are displayed correctly ","1. Open McDonald's application
+",N/A,"All images,banners  and icons should dispalyed correctly","All images,banners  and icons are  dispalyed correctly",Pass
+MD_HP_08,Verify all menu links navigate to the correct pages,"1. Open McDonald's application
+2.Click on the menus",N/A,All menu link should redirect to correct page,Menu's are redirected to the correct page,Pass
+MD_HP_09,Verify the home page content is scrollable,"1. Open McDonald's application
+",N/A,Home page content should scrollable,Scrolling possible,Pass
+MD_HP_10,Verify no spelling or grammatical errors are present in text,"1. Open McDonald's application
+",N/A,No spelling or grammatical errors should be there,No grammatical mistakes,Pass
+MD_HP_11,Verify the social media links are at the footer and redirects to correct pages,"1. Open McDonald's application
+2.Click on the social media lnks",N/A,Social media links at the footer should redirects to correct pages,Redirects to correct page,Pass
+MD_HP_12,Verify homepage works fine in both portrait and landscape modes,"1. Open McDonald's application
+",N/A,Home page should works smoothly in both portrait and landscape modes,Home page works properly,Pass
+MD_HP_13,Verify current location detection is working and shows nearest McDonald's outlets,"1. Open McDonald's application
+2.Click on the current location link",N/A,Current location detection should be working,Current location detection is working,Pass
+MD_HP_14,Verify images of food items are clear and match product descriptions,"1. Open McDonald's application
+",N/A,Images of food items should clear and match product descriptions,Image of food items and product descriptions are clear,Pass
+MD_HP_15,Verify pricing is displayed correctly for featured items on homepage,"1. Open McDonald's application
+",N/A,Pricing should displayed correctly,Pricing  displayed correctly,Pass
+MD_HP_16,Verify promo code link is avilable at home page,"1. Open McDonald's application
+",N/A,Promo code link should be there,Promo code link displayed,Pass
+MD_HP_17,Verify user points should displayed on the home page,"1. Open McDonald's application
+",N/A,User points should displayed in the home page,User points displayed,Pass
+MD_HP_18,Verify QR code for collectig points also displayed at the homepage,"1. Open McDonald's application
+",N/A,Qr code should display on the home page,Qr code displayed,Pass
